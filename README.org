@@ -4,7 +4,7 @@ Simple neural network library for Common Lisp
 
 |---------+--------------------------------------------------------|
 | source  | git:https://codeberg.org/glv/simple-neural-network.git |
-| commit  | 0644be2                                                |
+| commit  | 5622a8d                                                |
 | systems | simple-neural-network                                  |
 |---------+--------------------------------------------------------|
 -------------------------------------|
